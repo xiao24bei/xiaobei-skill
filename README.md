@@ -2,7 +2,7 @@
 
 大家好，我是**小北在读研**，研二在读，电子信息专业。目前主要做 **AI + 科研**、**Agent 赋能科研工作流** 相关内容。全网10w➕粉丝，感兴趣的朋友也可以关注一下我的抖音：小北在读研
 
-长期分享科研工具、论文阅读、学术绘图、科研 Agent、AI 自动化和研究生提效方法。除了这个开源 skill，我还在维护个人学术网站 [xiaobeiai.top](https://xiaobeiai.top) 和科研 API 中转站 [beiapi.cn](https://beiapi.cn)。
+长期分享科研工具、论文阅读、学术绘图、科研 Agent、AI 自动化和研究生提效方法。除了这个开源 skill，我还在维护个人学术网站 [xiaobeiai.top](https://xiaobeiai.top) 和科研 API 中转站 [xiaobeiapi.com](https://xiaobeiapi.com)。
 
 ## 加入科研 AI 交流
 
@@ -26,7 +26,7 @@
 你也可以通过这些入口了解我正在做的东西：
 
 - 个人学术网站：[xiaobeiai.top](https://xiaobeiai.top)
-- 科研 API 中转站：[beiapi.cn](https://beiapi.cn)
+- 科研 API 中转站：[xiaobeiapi.com](https://xiaobeiapi.com)
 - 内容方向：AI + 科研、Agent 赋能科研、研究生提效、学术绘图、论文工作流
 
 ## 开源 Skill 合集
